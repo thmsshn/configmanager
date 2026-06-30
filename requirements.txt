@@ -1,0 +1,6 @@
+sqlalchemy
+pydantic
+pydantic-settings
+psycopg2-binary
+confluent-kafka
+netmiko
